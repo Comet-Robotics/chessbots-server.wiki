@@ -15,27 +15,27 @@
 `Checksum,RobotID,PacketType,CONTENTS`  
 
 ## Packet types:
-`00 Nothing`  
-`01 Ping:`  
+### `00 Nothing`  
+### `01 Ping:`  
     `RobotID from`  
-`02 PingResponse:`  
+### `02 PingResponse:`  
     `RobotID from`  
-`03 Query`  
+### `03 Query`  
     `<some sort of flags>`  
-`04 QueryResp`  
+###`04 QueryResp`  
     `RobotID from`  
     `<comma seperated responses>`  
-`05 MoveToSpace`  
+###`05 MoveToSpace`  
     `uint4 x`  
     `uint4 y`  
     `Rotation rot`  
-`06 MoveToPos`  
+###`06 MoveToPos`  
     `uint32 x`  
     `uint32 y`  
     `Rotation rot`  
     `uint8 vel`  
     `uint8 rotVel`  
-`07 MoveComplete`  
+###`07 MoveComplete`  
     `bool success`  
     `uint32 newX`  
     `uint32 newY`     
