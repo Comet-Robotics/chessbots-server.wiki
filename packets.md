@@ -6,13 +6,13 @@
 `uint32: 8 hex digits`  
 
 ## General packet format
-`Checksum: 4 hex character Adler32 checksum of entire packet after checksum`  
-`RobotID: 2 hex character robot discriminator, ff for multicast and fe for server`   
-`PacketType: 2 hex character packet type identifier`  
-`Contents: Whatever goes in the packet, up to 89 bytes`  
-`Rotation: uint16 0-360 `  
+Checksum: 4 hex character Adler32 checksum of entire packet after checksum    
+RobotID: 2 hex character robot discriminator, ff for multicast and fe for server   
+PacketType: 2 hex character packet type identifier  
+Contents: Whatever goes in the packet, up to 89 bytes  
+Rotation: uint16 0-360   
 
-`Checksum,RobotID,PacketType,CONTENTS`  
+Checksum,RobotID,PacketType,CONTENTS   
 
 ## Packet types
 ### `00 Nothing`  
