@@ -1,9 +1,9 @@
 # Packet Format:
 ## Data types:
-`bool`
-`uint4: a single hex digit`
-`uint16: 4 hex digits`
-`uint32: 8 hex digits`
+`bool`   
+`uint4: a single hex digit`  
+`uint16: 4 hex digits`  
+`uint32: 8 hex digits`  
 
 ## General packet format:
 `Checksum: 4 hex character Adler32 checksum of entire packet after checksum`
