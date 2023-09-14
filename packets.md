@@ -1,11 +1,11 @@
 # Packet Format:
-## Data types:
+## Data types
 `bool`   
 `uint4: a single hex digit`  
 `uint16: 4 hex digits`  
 `uint32: 8 hex digits`  
 
-## General packet format:
+## General packet format
 `Checksum: 4 hex character Adler32 checksum of entire packet after checksum`  
 `RobotID: 2 hex character robot discriminator, ff for multicast and fe for server`   
 `PacketType: 2 hex character packet type identifier`  
@@ -14,7 +14,7 @@
 
 `Checksum,RobotID,PacketType,CONTENTS`  
 
-## Packet types:
+## Packet types
 ### `00 Nothing`  
 ### `01 Ping:`  
     `RobotID from`  
