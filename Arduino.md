@@ -1,4 +1,4 @@
-This is the home for all Arduino code and documentation!
+# Arduino Software
 
-Communication:
+## Communication:
 [Packet Transmission](packets)
