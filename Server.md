@@ -1,1 +1,75 @@
-This is the home page for the NodeJS chessBot Server
+# Intro
+
+# server.js
+
+# BotManager.js
+
+## Classes
+### Point
+Represents an integer position in 2D space. Used to store a location on the board  
+_**x:**_ The horizontal location starting from 0 at the far left of the board  
+_**y:**_ The vertical location starting from 0 at the far top of the board
+### ChessPiece
+Represents a chess piece on a board. Each one will be tied to a physical chess bot  
+_**id:**_ The id of the chess bot this object is tied to. Each object will have a unique id  
+_**type:**_ The type of chess piece this object is. Example: Knight, Rook, Queen, etc  
+_**color:**_ The color of the chess piece. Usually Black or White, but can technically be any color  
+_**location:**_ A Point object that stores where a piece is on the board
+### Path
+Represents the path a chess bot tied to a ChessPiece will move  
+_**piece:**_ The ChessPiece that is going to be moved  
+_**horizontal:**_ The number of horizontal tiles the piece will move. Negative is left, positive right  
+_**vertical:**_ The number of vertical tiles the piece will move. Negative is up, positive down
+
+## Functions
+### getStatus()
+Whenever server.js calls this, it will return whether the BotManager is in  
+the process of moving bots
+### initializeBoard()
+Runs whenever a new BotManager object is created
+Creates an empty 10x10 matrix for the board. Calls populateBoard() to fill it
+### calculateAllCollisions()
+Determine every robot in the way of a path and put them into an array
+### calculatePath()
+Calculates the number of horizontal and vertical tiles to get from one position  
+to another and returns it
+
+## In Progress
+### updateMatrix()
+Takes in two points  
+Move an object on the board at from one position to another
+### convertStringToPoint()
+Takes a position in the form "a2", "d7", etc and converts it into a point object
+### populateBoard()
+Will fill the board with the correct chess pieces for starting a new game  
+For our virtual board, black side will be on the bottom  
+Each ChessPiece will have a unique id (starting from the top left white rook with id 1)  
+Empty spaces will be filled with a ChessPiece with id 0  
+Make sure to keep in mind the 1 tile deadzone around the border
+### recursiveCalculateCollision()
+Will go down a path to find a new path for every bot until an empty space
+### shiftCollisions()
+Takes in all the phases and shifts them out of the way  
+Also return the path to move them back  
+Shifts bots in phases from outer to inner
+
+## Needs Coding
+### unshiftCollisions - Difficulty 3
+Takes an array of paths for the shifted bots and move them back  
+Unshifts bots in phases from inner to outer
+### createPhases - Difficulty 6
+Goes through all the collisions of the main bot  
+Determines what all bots have to move, and when
+
+## Requires Prerequisite Communications Testing
+### moveSingleBot
+Takes in a path object, sends the movement command to the corresponding bot, then  
+holds until it gets a response from moved bot
+### moveMultipleBots
+Takes in an array of path objects, sends the movement command to the corresponding  
+bots, then holds until it gets a response from all moved bots
+### sendLeaveSignal
+Sends a signal to a chess bot that tells it to leave the board  
+This will only ever send when the bot has been moved to a padding space
+
+# Xbee.js
