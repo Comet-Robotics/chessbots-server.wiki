@@ -37,6 +37,9 @@ Determine every robot in the way of a path and put them into an array
 ### calculatePath()
 Calculates the number of horizontal and vertical tiles to get from one position  
 to another and returns it
+### recursiveCalculateCollision()
+Will go down a path to find a new path for every bot until an empty space  
+Paths are not prevented from intersecting. Requires extensive testing
 
 ## In Progress
 ### updateMatrix()
@@ -74,20 +77,6 @@ void populateBoard() {
     }
 }
 ```
-### recursiveCalculateCollision()
-Will go down a path to find a new path for every bot until an empty space
-```
-void recursiveCalculateCollision(Point from, ChessPiece piece, Path[][] collection) {
-    Point next = use *from* to determine where bot needs to move to get out of way
-    Path nextPath = calculatePath(piece.location, next)
-    add nextPath to collection
-    ChessPiece[] collisions = calculateAllCollisions(nextPath)
-    // If there are no more collisions, this loop won't run, and recursion stops
-    loop through collisions -> currentCollision {
-        recursiveCalculateCollision(from, currentCollision, collection)
-    }
-}
-```
 ### shiftCollisions()
 Takes in all the phases and shifts them out of the way  
 Also return the path to move them back  
@@ -104,6 +93,14 @@ Path[][] shiftCollisions(Path[][] phases) {
         }
     }
     return unshifts
+}
+```
+### findShiftLocation
+```
+Point findShiftLocation(Point from, ChessPiece piece) {
+    I'm incapable of determining in my head how this function will look at the end
+    This will be the hardest logic in the server side by a landslide
+    I'm currently planning out all the possabilities
 }
 ```
 
