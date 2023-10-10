@@ -76,10 +76,10 @@ void populateBoard() {
 ```
 ### findShiftLocation
 ```
-Point findShiftLocation(Point from, ChessPiece piece) {
+Point findShiftLocation(Point from, Point to, Path path, ChessPiece piece) {
     I'm incapable of determining in my head how this function will look at the end
     This will be the hardest logic in the server side by a landslide
-    I'm currently planning out all the possabilities
+    I'm currently planning out all the possibilities
 }
 ```
 
@@ -97,9 +97,10 @@ void unshiftCollisions(Path[][] unshifts) {
 ```
 ### createPhases - Difficulty 6
 Goes through all the collisions of the main bot  
-Determines what all bots have to move, and when
+Determines what all bots have to move, and when  
+(Don't rely on this psuedo code. It is outdated)
 ```
-Path[][] createPhases(Point from, Point to, ChessPiece[] mainCollisions) {
+Path[][] createPhases(Point from, Point to, Path path, ChessPiece[] mainCollisions) {
     Path[][] phases
     loop through mainCollisions -> currentCollision {
         if piece's location isn't the same as *to* {
