@@ -32,11 +32,17 @@ the process of moving bots
 ### initializeBoard()
 Runs whenever a new BotManager object is created
 Creates an empty 10x10 matrix for the board. Calls populateBoard() to fill it
+### convertStringToPoint()
+Takes a position in the form "a2", "d7", etc and converts it into a point object
 ### calculateAllCollisions()
 Determine every robot in the way of a path and put them into an array
 ### calculatePath()
 Calculates the number of horizontal and vertical tiles to get from one position  
 to another and returns it
+### shiftCollisions()
+Takes in all the phases and shifts them out of the way  
+Also return the path to move them back  
+Shifts bots in phases from outer to inner
 ### recursiveCalculateCollision()
 Will go down a path to find a new path for every bot until an empty space  
 Paths are not prevented from intersecting. Requires extensive testing
@@ -49,15 +55,6 @@ Move an object on the board at from one position to another
 void updateMatrix(Point from, Point to) {
     board[to.x][to.y] = board[from.x][from.y]
     board[from.x][from.y] = 0
-}
-```
-### convertStringToPoint()
-Takes a position in the form "a2", "d7", etc and converts it into a point object
-```
-Point convertStringToPoint(*String stringPoint*) {
-    turn stringPoint into int x and int y
-    Point point = new Point(x, y)
-    return point
 }
 ```
 ### populateBoard()
@@ -75,24 +72,6 @@ void populateBoard() {
             board[x][y] = piece
         }
     }
-}
-```
-### shiftCollisions()
-Takes in all the phases and shifts them out of the way  
-Also return the path to move them back  
-Shifts bots in phases from outer to inner
-```
-Path[][] shiftCollisions(Path[][] phases) {
-    Path[][] unshifts
-    loop for length of phases' outermost array (number of phases) -> phaseIndex {
-        Path phaseMoves = phases[phaseIndex]
-        moveMultipleBots(phaseMoves)
-        loop through phaseMoves -> pathIndex {
-            Path invertedPath = invert the horizontal and vertical in phase to get the path back
-            add invertedPath to unshifts[phaseIndex][pathIndex]
-        }
-    }
-    return unshifts
 }
 ```
 ### findShiftLocation
