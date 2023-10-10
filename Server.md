@@ -103,11 +103,11 @@ Path[][] createPhases(Point from, Point to, ChessPiece[] mainCollisions) {
     Path[][] phases
     loop through mainCollisions -> currentCollision {
         if piece's location isn't the same as *to* {
-            Path[][] recursiveCollections
+            Path[] recursiveCollections
             ChessPiece rootPiece = board[currentCollision.location.x][currentCollision.location.y]
-            recursiveCalculateCollision(from, rootPiece, recursiveCollections)
+            recursiveCalculateCollision(from, rootPiece, recursiveCollections, 0)
 
-            // recursiveCalculateCollision will modify recursiveCollections
+            // recursiveCalculateCollision will modify recursiveCollections and make it a Path[][]
             int difference = length of recursiveCollections - length of phases
             if difference is bigger than 1 {
                 increase size of first phase array by difference
