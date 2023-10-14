@@ -31,7 +31,16 @@ Whenever server.js calls this, it will return whether the BotManager is in
 the process of moving bots
 ### initializeBoard()
 Runs whenever a new BotManager object is created
-Creates an empty 10x10 matrix for the board. Calls populateBoard() to fill it
+Creates an empty 10x10 matrix for the board. After this runs, populateBoard() is run to fill it
+### populateBoard()
+Will fill the board with the correct chess pieces for starting a new game  
+For our virtual board, black side will be on the bottom  
+Each ChessPiece will have a unique id (starting from the top left white rook with id 1)  
+Empty spaces will be filled with a ChessPiece with id 0  
+Make sure to keep in mind the 1 tile deadzone around the border
+### updateMatrix()
+Takes in two points  
+Move an object on the board at from one position to another
 ### convertStringToPoint()
 Takes a position in the form "a2", "d7", etc and converts it into a point object
 ### calculateAllCollisions()
@@ -43,58 +52,23 @@ to another and returns it
 Takes in all the phases and shifts them out of the way  
 Also return the path to move them back  
 Shifts bots in phases from outer to inner
+### unshiftCollisions()
+Takes an array of paths for the shifted bots and move them back  
+Unshifts bots in phases from inner to outer
+### calculateQuadrant()
+Calculates which quadrant a point is in
+### calculateIfMovementAxisHorizontal()
+Calculate whether piece needs to move horizontally or vertically to get out of the way of a path
+### findShiftLocation()
+Determines where a piece needs to move depending on it's position to the main bot and edge of board
 ### recursiveCalculateCollision()
 Will go down a path to find a new path for every bot until an empty space  
 Paths are not prevented from intersecting. Requires extensive testing
 
 ## In Progress
-### updateMatrix()
-Takes in two points  
-Move an object on the board at from one position to another
-```
-void updateMatrix(Point from, Point to) {
-    board[to.x][to.y] = board[from.x][from.y]
-    board[from.x][from.y] = 0
-}
-```
-### populateBoard()
-Will fill the board with the correct chess pieces for starting a new game  
-For our virtual board, black side will be on the bottom  
-Each ChessPiece will have a unique id (starting from the top left white rook with id 1)  
-Empty spaces will be filled with a ChessPiece with id 0  
-Make sure to keep in mind the 1 tile deadzone around the border
-```
-void populateBoard() {
-    loop through board vertically -> y {
-        loop through board horizontally -> x{
-            code to determine what should be in this spot on the board
-            ChessPiece piece = whatever piece should be at this spot
-            board[x][y] = piece
-        }
-    }
-}
-```
-### findShiftLocation
-```
-Point findShiftLocation(Point from, Point to, Path path, ChessPiece piece) {
-    I'm incapable of determining in my head how this function will look at the end
-    This will be the hardest logic in the server side by a landslide
-    I'm currently planning out all the possibilities
-}
-```
+N/A
 
 ## Needs Coding
-### unshiftCollisions - Difficulty 3
-Takes an array of paths for the shifted bots and move them back  
-Unshifts bots in phases from inner to outer
-```
-void unshiftCollisions(Path[][] unshifts) {
-    loop in reverse for length of unshift's outermost array (number of phases) -> loopIndex {
-        Path phaseMoves = unshifts[loopIndex]
-        moveMultipleBots(phaseMoves)
-    }
-}
-```
 ### createPhases - Difficulty 6
 Goes through all the collisions of the main bot  
 Determines what all bots have to move, and when  
