@@ -66,9 +66,6 @@ Will go down a path to find a new path for every bot until an empty space
 Paths are not prevented from intersecting. Requires extensive testing
 
 ## In Progress
-N/A
-
-## Needs Coding
 ### createPhases - Difficulty 6
 Goes through all the collisions of the main bot  
 Determines what all bots have to move, and when  
@@ -97,6 +94,9 @@ Path[][] createPhases(Point from, Point to, Path path, ChessPiece[] mainCollisio
     return phases
 }
 ```
+
+## Needs Coding
+N/A
 
 ## Requires Prerequisite Communications Testing
 ### moveSingleBot
