@@ -1,1 +1,0 @@
-This is the home for all aspects regarding the physical chessRobot
