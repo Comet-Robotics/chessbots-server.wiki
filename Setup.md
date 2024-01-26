@@ -97,3 +97,19 @@ Our last step is to setup VSCode for the project.
 3. VSCode will prompt you to install the recommended extensions, click yes.
 4. VSCode is ready to use!
 
+### Installing required dependencies
+ChessBots rely on a variety of external software in order for our code to run. To do this, we use yarn to manage the packages needed.
+
+1. Open Terminal
+2. Type in `npm install --global yarn`
+> [!NOTE]
+> You may need to provide elevated access. Use sudo on MacOS and Administrator on Windows
+3. Type in your user password
+4. This will install yarn to your system using NPM
+5. Open VSCode
+6. Open the chessBot project
+7. Open a new Terminal in VSCode (Ctrl + Shift + `)
+8. Run `yarn install`
+9. Run `yarn dev`
+10. In your in browser, open `localhost:3000`
+11. Done!
