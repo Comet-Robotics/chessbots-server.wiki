@@ -9,6 +9,7 @@ By following this guide, you should be able to have all of the necessary softwar
 * Git
 * Text Editor (vsCode)
 * NodeJS
+* Python
 
 ## Software Installation
 ### Git
@@ -42,6 +43,13 @@ Node is the software package that the chessBot web engine is built upon. Install
 2. Proceed with installer setup. 
 3. If prompted, allow it to be added to the PATH
 4. Done!
+
+### Python
+Python is required for PlatformIO, the software that allows us to upload code to the chessBot MicroControllers.
+
+1. Download Python Installer ([Download Here!](https://www.python.org/downloads/))
+2. Proceed with install process
+3. Done!
 
 ## Environment Setup!
 Now that all the software is installed, we can setup our environment for chessBots! The way I describe is my personal preference, so you can make some changes along the way if preferred. For simplicity, feel free to follow my steps exactly.
@@ -80,3 +88,12 @@ Now, we need to pull the latest version of the chessBot project to our computer.
 > Make sure to include the `/chessBot` at the end. This will create a chessBot folder for the project.
 <img width="1072" alt="Screenshot 2024-01-26 at 11 55 45 AM" src="https://github.com/Comet-Robotics/chessBot/assets/13490766/cf8eb1de-5731-4348-8e7e-5f6f0ad54221">
 7. Done! You now have the chessBot Source Code on your system!
+
+### Setting up VSCode
+Our last step is to setup VSCode for the project.
+
+1. Open VSCode
+2. Select "Open Folder" and choose the chessBot folder located in "dev"
+3. VSCode will prompt you to install the recommended extensions, click yes.
+4. VSCode is ready to use!
+
