@@ -1,1 +1,61 @@
-#Placeholder
+# Setting up your ChessBot Environment!
+By following this guide, you should be able to have all of the necessary software required for working on chessBots!
+
+> [!NOTE]  
+> There may be differences in the setup process for PC vs. Mac.
+> Overall, both processes will be very similar.
+
+## Software Required
+* Git
+* Text Editor (vsCode)
+* NodeJS
+
+## Software Installation
+### Git
+Git is the software that allows users to collaborate with their code! Having this allows you to pull the latest version of the ChessBot Repository onto your computer. If you already have Git installed, you can bypass this step. If you aren't sure, follow along. The simplest way to ensure Git is set up properly is to use a client like GitHub Desktop. This is how we will install moving forward.
+
+1. Create an account at Github.com
+> [!TIP]
+> If you already have an account, you can use your existing one
+2. Download GitHub Desktop for your system ([Download Here!](https://desktop.github.com/))
+3. Open the installer and proceed with the install process.
+4. When prompted, log in with your GitHub account.
+5. Choose to allow GitHub to configure Git. Do not configure manually.
+6. If you are on MacOS, when prompted, allow GitHub Desktop to be moved to the Application folder.
+7. Done!
+
+### VSCode
+VSCode is simply a text editor with a lot of great features for software development, such as powerful extensions, syntax hinting, and Git integration. This is what we recommend for all chessBot development for its ease of use. If you want to use another text editor, you may have a more difficult time moving forward since some of our extensions may not be compatible. 
+
+1. Download VSCode ([Download Here!](https://code.visualstudio.com/download))
+2. Proceed with install process
+> [!NOTE] 
+> If you are using MacOS, make sure to move to the application folder! It is not automatic for VSCode!
+3. Done!
+
+### NodeJS
+Node is the software package that the chessBot web engine is built upon. Installing it is crucial for the install NPM packages and compiling the software.
+
+1. Download NodeJS ([Download Here!](https://nodejs.org/en/download))
+> [!IMPORTANT]  
+> Select the LTS version, not current version
+2. Proceed with installer setup. 
+3. If prompted, allow it to be added to the PATH
+4. Done!
+
+## Environment Setup!
+Now that all the software is installed, we can setup our environment for chessBots! The way I describe is my personal preference, so you can make some changes along the way if preferred. For simplicity, feel free to follow my steps exactly.
+
+### Making a dev folder
+Having a dev folder is important. This is a location where git can pull your projects to, and a central location for all of your development work. It is important to avoid syncing your code in a cloud location, such as OneDrive, iCloud, Google Drive, Box, or Dropbox. This can cause issues when working with git, and should be avoided! Instead, backup your files the old fashioned way with an external drive, or make sure your work is pushed to Git.
+
+#### MacOS
+Setting up a dev folder on MacOS is simple!
+1. Open Finder
+2. Click "Go" at the top of the screen
+3. Click "Home"
+4. This will open your home folder, you should see things like "Downloads" and "Pictures" in here
+5. Create a new folder called "dev" in the home folder.
+> [!WARNING]
+> Saving your dev folder to Desktop or Documents is risky. These locations may be synced by iCloud on your system, which can cause damage!
+
