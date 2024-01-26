@@ -1,9 +1,9 @@
 Welcome to the ChessBot wiki!
 
-The project can be broken down into multiple main categories:
-* [Server](Server)
-* [Client](Client)
-* [ChessBot Software](ChessBot-Software)
-* [ChessBot Hardware](ChessBot-Hardware)
+If you want to learn more about the project, please have a look at the [Project Structure](Project-Structure)  
+
+If you want to contribute to the project, please check out the [Setup Guide](Setup)  
+
+After going through the Setup Guide, please read through our [Development Practices](Development)
 
 In addition, we also have helpful information for concepts used in the project in our [Resource Library](Resource-Library)
