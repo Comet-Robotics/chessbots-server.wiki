@@ -49,6 +49,14 @@ Now that all the software is installed, we can setup our environment for chessBo
 ### Making a dev folder
 Having a dev folder is important. This is a location where git can pull your projects to, and a central location for all of your development work. It is important to avoid syncing your code in a cloud location, such as OneDrive, iCloud, Google Drive, Box, or Dropbox. This can cause issues when working with git, and should be avoided! Instead, backup your files the old fashioned way with an external drive, or make sure your work is pushed to Git.
 
+#### Windows
+1. Open Explorer
+2. In the Explorer Address Bar, navigate to `C:/Users`
+3. Choose your user folder
+4. Create a new folder called "dev" in your user folder.
+> [!WARNING]
+> Saving your dev folder to Desktop or Documents is risky. These locations may be synced by Onedrive on your system, which can cause damage!
+
 #### MacOS
 Setting up a dev folder on MacOS is simple!
 1. Open Finder
@@ -59,3 +67,16 @@ Setting up a dev folder on MacOS is simple!
 > [!WARNING]
 > Saving your dev folder to Desktop or Documents is risky. These locations may be synced by iCloud on your system, which can cause damage!
 
+### Pulling chessBot
+Now, we need to pull the latest version of the chessBot project to our computer. For this, we will use Github Desktop. If you prefer to use the command line, feel free, we will not be explaining that in this guide.
+
+1. Open GitHub Desktop
+2. In your web browser, navigate to ChessBot Repo ([Click Here!](https://github.com/Comet-Robotics/chessBot))
+3. Click the green "Code" button
+4. Click "Open with GitHub Desktop" and accept the prompt.
+5. GitHub Desktop will open with the project. 
+6. Type in the correct folder, for macOS, that looks like this:
+> [!IMPORTANT]
+> Make sure to include the `/chessBot` at the end. This will create a chessBot folder for the project.
+<img width="1072" alt="Screenshot 2024-01-26 at 11 55 45 AM" src="https://github.com/Comet-Robotics/chessBot/assets/13490766/cf8eb1de-5731-4348-8e7e-5f6f0ad54221">
+7. Done! You now have the chessBot Source Code on your system!
