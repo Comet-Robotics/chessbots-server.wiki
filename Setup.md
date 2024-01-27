@@ -113,3 +113,10 @@ ChessBots rely on a variety of external software in order for our code to run. T
 9. Run `yarn dev`
 10. In your in browser, open `localhost:3000`
 11. Done!
+
+### Windows Permissions Issues
+In some situations, Windows will claim you do not have permission to run commands. Follow these steps to fix:
+1. First, Open PowerShell with Run as Administrator.
+2. Then, run this command in PowerShell
+`Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`
+3. Close and Re-Open VSCode
