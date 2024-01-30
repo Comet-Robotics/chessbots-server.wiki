@@ -120,3 +120,9 @@ In some situations, Windows will claim you do not have permission to run command
 2. Then, run this command in PowerShell
 `Set-ExecutionPolicy -ExecutionPolicy RemoteSigned`
 3. Close and Re-Open VSCode
+
+## Running ChessBots!
+
+1. Open the project in VSCode
+2. Open a Terminal in VSCode
+3. Type in "yarn dev"
