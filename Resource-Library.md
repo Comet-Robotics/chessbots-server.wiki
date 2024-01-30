@@ -4,7 +4,7 @@ Stuff is just kind of tossed in here in a semi sorted manner. If you come across
 ### Programming Fundamentals
 
 ### Git and Github
-https://www.youtube.com/watch?v=USjZcfj8yxE
+[Git in 15 Minutes](https://www.youtube.com/watch?v=USjZcfj8yxE)
 
 ### VSCode
 
