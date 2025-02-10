@@ -14,13 +14,6 @@ Stuff is just kind of tossed in here in a semi sorted manner. If you come across
 
 ### Networking Concepts
 
-### ESP32
-[What is a Circular Buffer](https://en.wikipedia.org/wiki/Circular_buffer)  
-[Why RTOS?](https://www.freertos.org/about-RTOS.html)  
-[RTOS Fundamentals](https://www.freertos.org/implementation/a00002.html)
-
-### C++
-
 ### Typescript
 
 ### CSS
