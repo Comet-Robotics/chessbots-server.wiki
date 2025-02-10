@@ -1,4 +1,4 @@
-Welcome to the ChessBot Server wiki!
+Welcome to the ChessBots Server wiki!
 
 If you want to learn more about the project or get involved with ChessBots server development, this is the place to be!  
 
@@ -10,12 +10,12 @@ If you want to want to start developing the server side, first check out our [Se
 You can then read through the [Server Development Guide](Server-Development).
 
 ## Embedded
-The ChessBot embedded software handles receiving movement commands from the server, and figuring out how to move the motors and read the sensors to comply with the command. The ChessBot uses an ESP32-S2 Mini as the microcontroller and transmitter/receiver. The onboard logic uses C++ and the Arduino Framework.
+The ChessBots embedded software handles receiving movement commands from the server, and figuring out how to move the motors and read the sensors to comply with the command. The ChessBot uses an ESP32-S2 Mini as the microcontroller and transmitter/receiver. The onboard logic uses C++ and the Arduino Framework.
 
 To learn more about the Embedded side of ChessBots, please take a look at at the [ChessBots Embedded Wiki](https://github.com/Comet-Robotics/chessbot-embedded-arduino/wiki)
 
 ## ChessBot Hardware
-A new PCB is being made for the ChessBots that will allow them to work easily with an ESP32-S2 Mini microcontroller.
+A  prototype PCB has been made for the ChessBots that allow them to work easily with an ESP32-S2 Mini microcontroller. It will soon have a final revision made so that the PCBs for all of the bots can be ordered.
 
 ## Resource Library
 In addition, we also have helpful information for concepts used in the project in our [Resource Library](Resource-Library)
