@@ -1,19 +1,18 @@
-# Setting up your ChessBot Environment!
-By following this guide, you should be able to have all of the necessary software required for working on chessBots!
+# Setting up your Environment!
+By following this guide, you should be able to have all of the necessary software required for working on the ChessBots Server!
 
 > [!NOTE]  
-> There may be differences in the setup process for PC vs. Mac.
+> There may be differences in the setup process for Windows, Linux, and Mac.
 > Overall, both processes will be very similar.
 
 ## Software Required
 * Git
-* Text Editor (vsCode)
+* Text Editor (VSCode)
 * NodeJS
-* Python
 
 ## Software Installation
 ### Git
-Git is the software that allows users to collaborate with their code! Having this allows you to pull the latest version of the ChessBot Repository onto your computer. If you already have Git installed, you can bypass this step. If you aren't sure, follow along. The simplest way to ensure Git is set up properly is to use a client like GitHub Desktop. This is how we will install moving forward.
+Git is the software that allows users to collaborate with their code! Having this allows you to pull the latest version of the ChessBots Repository onto your computer. If you already have Git installed, you can bypass this step. If you aren't sure, follow along. The simplest way to ensure Git is set up properly is to use a client like GitHub Desktop. This is how we will install moving forward.
 
 1. Create an account at Github.com
 > [!TIP]
@@ -26,7 +25,7 @@ Git is the software that allows users to collaborate with their code! Having thi
 7. Done!
 
 ### VSCode
-VSCode is simply a text editor with a lot of great features for software development, such as powerful extensions, syntax hinting, and Git integration. This is what we recommend for all chessBot development for its ease of use. If you want to use another text editor, you may have a more difficult time moving forward since some of our extensions may not be compatible. 
+VSCode is simply a text editor with a lot of great features for software development, such as powerful extensions, syntax hinting, and Git integration. This is what we recommend for all ChessBots development for its ease of use. If you want to use another text editor, you may have a more difficult time moving forward since some of our extensions may not be compatible. 
 
 1. Download VSCode ([Download Here!](https://code.visualstudio.com/download))
 2. Proceed with install process
@@ -44,15 +43,8 @@ Node is the software package that the chessBot web engine is built upon. Install
 3. If prompted, allow it to be added to the PATH
 4. Done!
 
-### Python
-Python is required for PlatformIO, the software that allows us to upload code to the chessBot MicroControllers.
-
-1. Download Python Installer ([Download Here!](https://www.python.org/downloads/))
-2. Proceed with install process
-3. Done!
-
 ## Environment Setup!
-Now that all the software is installed, we can setup our environment for chessBots! The way I describe is my personal preference, so you can make some changes along the way if preferred. For simplicity, feel free to follow my steps exactly.
+Now that all the software is installed, we can setup our environment for ChessBots! The way I describe is my personal preference, so you can make some changes along the way if preferred. For simplicity, feel free to follow my steps exactly.
 
 ### Making a dev folder
 Having a dev folder is important. This is a location where git can pull your projects to, and a central location for all of your development work. It is important to avoid syncing your code in a cloud location, such as OneDrive, iCloud, Google Drive, Box, or Dropbox. This can cause issues when working with git, and should be avoided! Instead, backup your files the old fashioned way with an external drive, or make sure your work is pushed to Git.
@@ -75,19 +67,19 @@ Setting up a dev folder on MacOS is simple!
 > [!WARNING]
 > Saving your dev folder to Desktop or Documents is risky. These locations may be synced by iCloud on your system, which can cause damage!
 
-### Pulling chessBot
-Now, we need to pull the latest version of the chessBot project to our computer. For this, we will use Github Desktop. If you prefer to use the command line, feel free, we will not be explaining that in this guide.
+### Pulling The ChessBots Server Repo
+Now, we need to pull the latest version of the ChessBots Server code to our computer. For this, we will use Github Desktop. If you prefer to use the command line, feel free, we will not be explaining that in this guide.
 
 1. Open GitHub Desktop
-2. In your web browser, navigate to ChessBot Repo ([Click Here!](https://github.com/Comet-Robotics/chessBot))
+2. In your web browser, navigate to ChessBots Server Repo ([Click Here!](https://github.com/Comet-Robotics/chessBot))
 3. Click the green "Code" button
 4. Click "Open with GitHub Desktop" and accept the prompt.
 5. GitHub Desktop will open with the project. 
 6. Type in the correct folder, for macOS, that looks like this:
 > [!IMPORTANT]
-> Make sure to include the `/chessBot` at the end. This will create a chessBot folder for the project.
+> Make sure to include the `/chessbots-server` at the end. This will create a chessbots-server folder for the project.
 <img width="1072" alt="Screenshot 2024-01-26 at 11 55 45 AM" src="https://github.com/Comet-Robotics/chessBot/assets/13490766/cf8eb1de-5731-4348-8e7e-5f6f0ad54221">
-7. Done! You now have the chessBot Source Code on your system!
+7. Done! You now have the ChessBots Server Source Code on your system!
 
 ### Setting up VSCode
 Our last step is to setup VSCode for the project.
@@ -98,7 +90,7 @@ Our last step is to setup VSCode for the project.
 4. VSCode is ready to use!
 
 ### Installing required dependencies
-ChessBots rely on a variety of external software in order for our code to run. To do this, we use yarn to manage the packages needed.
+ChessBots Server relies on a variety of external software in order for our code to run. To do this, we use yarn to manage the packages needed.
 
 1. Open Terminal
 2. Type in `npm install --global yarn`
