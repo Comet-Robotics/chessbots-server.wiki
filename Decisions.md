@@ -14,7 +14,7 @@ Currently there are multiple data types on the server that are used to represent
 
 ![Screenshot of the robot simulator with annotations](https://github.com/user-attachments/assets/6239e7e5-ce1a-46fd-ac16-549ca2d8dcda)
 
-^^ that image is still a little wrong, need to redo and add more clarifying stuff for coordinates
+^^ that image is still a little wrong, need to redo and add more clarifying stuff for coordinates. ignore this for now lol
 
 The grid represents all the places in space that a robot can be. The grid is 12 squares wide x 12 squares tall, with the center 8 x 8 squares being used for the chessboard. The additional 2 'rings' of squares around the chess board are used to store robots in a location off the chess board when captured, or for intermediary moves where robots need to be temporarily moved off the board to create a path for other robots to move.
 
