@@ -20,7 +20,7 @@ The grid represents all the places in space that a robot can be. The grid is 12 
 
 The origin of the grid, coordinate `(0, 0)`, is at the bottom-left corner of the bottom-left square. The 
 
-[`GridIndices`](https://github.com/Comet-Robotics/chessbots-server/blob/deafe9114bd8df9571dd9d1b5a8bfb8721ff24fa/src/server/robot/grid-indices.ts) and [`Square`](https://github.com/Comet-Robotics/chessbots-server/blob/deafe9114bd8df9571dd9d1b5a8bfb8721ff24fa/src/server/utils/square.ts) are similar to each other. Both a `Square` or `GridIndices` instance refers to the full area of a full grid cell. A `Position` refers to a specific point in space.
+[`GridIndices`](https://github.com/Comet-Robotics/chessbots-server/blob/deafe9114bd8df9571dd9d1b5a8bfb8721ff24fa/src/server/robot/grid-indices.ts) and [`Square`](https://github.com/Comet-Robotics/chessbots-server/blob/deafe9114bd8df9571dd9d1b5a8bfb8721ff24fa/src/server/utils/square.ts) are similar to each other. Both a `Square` or `GridIndices` instance refers to the full area of a full grid cell. A [`Position`](https://github.com/Comet-Robotics/chessbots-server/blob/deafe9114bd8df9571dd9d1b5a8bfb8721ff24fa/src/server/robot/position.ts) refers to a specific point in space.
 
 - The bottom left most corner cell on the grid as a `GridIndices` instance is `(0, 0)`. This is not representable as a `Square`.
 - The bottom left most corner cell on the chess board as a `GridIndices` instance is `(2, 2)`. As a `Square`, this is `a1`.
