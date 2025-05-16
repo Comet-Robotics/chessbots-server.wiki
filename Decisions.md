@@ -2,7 +2,7 @@
 
 There's a lot of small, one-off decisions that we discuss in-person or in random Discord messages that never get documented, but should be, since they are pretty critical to the future of the project. We need to be on the same page with the technical choices we make since we have a lot of moving pieces that all need to agree with each other for this project to work. This is a space to document those choices as we remember them. We can change our minds on things later, just make sure it gets documented here, please!
 
-- _Jason Antwi-Appah_
+\- _Jason Antwi-Appah_
 
 ---
 
