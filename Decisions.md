@@ -20,7 +20,7 @@ The grid represents all the places in space that a robot can be. The grid is 12 
 
 The grid is unitless and doesn't prescribe that each square must be of a specific physical dimension. This is so we can run in different spaces with bigger or smaller square dimensions. 
 
-On start up, each robot runs a process to determine the size of a square using the IR sensors on the bottom of the robot and align itself to the center.  Each robot handles translating the position given on the server, which is relative to the grid, to IRL distance units and coordinates, which it does by using the physical square dimensions that it measured. The grid cell size isn't known to the server, and generally should only be a concern on the embedded side of things.
+On start up, each robot runs a process to determine the size of a square using the IR sensors on the bottom of the robot and align itself to the center. When moving, each robot handles translating the unitless positions and distance calculated on the server, which is relative to the grid, to IRL distance units and coordinates, which it does by using the physical square dimensions that it measured. The grid cell size isn't known to the server, and generally should only be a concern on the embedded side of things.
 
 The origin of the grid, coordinate `(0, 0)`, is at the bottom-left corner of the bottom-left square.
 
